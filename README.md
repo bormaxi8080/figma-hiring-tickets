@@ -24,4 +24,6 @@ This layouts integrated with Anima Application (www.animaapp.com) through Anima 
 
 ## Rights and reuse
 
-The previews and exported layouts include employer and product branding. No blanket permission is granted for those assets, fonts or exported bundles. Only original, cleared templates explicitly marked CC BY 4.0 will carry that license.
+The project maintainer confirms that the respective employers gave permission to use their logos and recruitment layouts in the examples published here. To the best of the maintainer’s knowledge, this use respects the rights of the copyright and trademark holders and complies with the applicable agreements and terms of use.
+
+The employers retain their rights in their branding and materials. Permission for this showcase does not extend to reuse in other campaigns or products. Check the terms for each logo, layout, font and exported asset before reuse. CC BY 4.0 applies only to original templates explicitly marked with that license.
